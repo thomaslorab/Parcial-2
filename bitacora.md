@@ -80,3 +80,18 @@ Decisión: Aceptado.
 Por qué: Las respuestas corresponden a los resultados obtenidos al ejecutar el código.
 
 Cómo verifiqué que el resultado era correcto: [Completar después de comparar los valores de respuestas.md con los resultados de la terminal].
+
+# Etapa 3. Dashboard
+
+## Entrada 7
+
+
+Prompt (copiado textualmente): listo chat guiame con la ultima etapa para finalizar mi parcial2
+
+Qué respondió la IA: Generó el código de una aplicación en Streamlit con filtros encadenados, métricas, gráficos y una tabla resumen por proveedor.
+
+Decisión: Aceptado.
+
+Por qué: El código utiliza los métodos permitidos y cumple con los requisitos solicitados para el dashboard.
+
+Cómo verifiqué que el resultado era correcto: Cómo verifiqué que el resultado era correcto: Ejecuté la aplicación con streamlit run app.py. Comprobé que aparecieran las métricas, los gráficos y la tabla resumen. Probé el filtro de Hospital Itagüí y observé que los proveedores y los resultados cambiaron correctamente, mostrando 40 ensayos y un cumplimiento del 90.0 %.
